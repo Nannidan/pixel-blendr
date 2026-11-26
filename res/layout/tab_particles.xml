@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll_tab_particles"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/amoled_black"
+    android:fillViewport="true"
+    android:scrollbars="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/amoled_black"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- CARD 1: INTERACTIVE PARTICLE PREVIEW & SET WALLPAPER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card_magenta"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.06"
+                android:text="PHYSICS &amp; GRAVITY PARTICLE ENGINE"
+                android:textColor="@color/neon_magenta"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_ptc_active_summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="8dp"
+                android:text="Preset: Neon Rain • Touch &amp; Tilt Active"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <com.nannidan.pixelblendr.ParticlePreviewView
+                android:id="@+id/view_particle_preview"
+                android:layout_width="match_parent"
+                android:layout_height="210dp"
+                android:background="@color/amoled_black" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_ptc_burst_test"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_btn_cyan"
+                    android:text="Burst Pulse"
+                    android:textAllCaps="false"
+                    android:textColor="@color/neon_cyan"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_ptc_set_wallpaper"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1.7"
+                    android:background="@drawable/bg_btn_green"
+                    android:text="SET PARTICLE WALLPAPER"
+                    android:textAllCaps="false"
+                    android:textColor="@color/neon_green"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- CARD 2: 16 PLAYABLE PARTICLE PRESETS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card_cyan"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.06"
+                android:text="16 PARTICLE PRESET MODES"
+                android:textColor="@color/neon_cyan"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/container_particle_presets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- CARD 3: MULTI-TOUCH MODE & PHYSICS SLIDERS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card_magenta"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.06"
+                android:text="TOUCH INTERACTION &amp; PHYSICS"
+                android:textColor="@color/neon_magenta"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_ptc_touch_attract"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_selected"
+                    android:text="Attract"
+                    android:textAllCaps="false"
+                    android:textColor="@color/neon_cyan"
+                    android:textSize="11sp" />
+
+                <Button
+                    android:id="@+id/btn_ptc_touch_repel"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Repel"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+
+                <Button
+                    android:id="@+id/btn_ptc_touch_vortex"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Vortex"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+
+                <Button
+                    android:id="@+id/btn_ptc_touch_burst"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Burst"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_ptc_gravity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Gravity Strength: 1.00x"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <SeekBar
+                android:id="@+id/sb_ptc_gravity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="300"
+                android:progressTint="@color/neon_cyan"
+                android:thumbTint="@color/neon_magenta" />
+
+            <TextView
+                android:id="@+id/tv_ptc_count"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Particle Count: 120"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <SeekBar
+                android:id="@+id/sb_ptc_count"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="335"
+                android:progressTint="@color/neon_cyan"
+                android:thumbTint="@color/neon_magenta" />
+
+            <TextView
+                android:id="@+id/tv_ptc_speed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Speed / Damping: 1.00x"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <SeekBar
+                android:id="@+id/sb_ptc_speed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="230"
+                android:progressTint="@color/neon_cyan"
+                android:thumbTint="@color/neon_magenta" />
+
+            <TextView
+                android:id="@+id/tv_ptc_touch_force"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Touch Force: 1.30x"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <SeekBar
+                android:id="@+id/sb_ptc_touch_force"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="300"
+                android:progressTint="@color/neon_cyan"
+                android:thumbTint="@color/neon_magenta" />
+
+            <TextView
+                android:id="@+id/tv_ptc_bounce"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Collision Bounce: 0.78"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <SeekBar
+                android:id="@+id/sb_ptc_bounce"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="88"
+                android:progressTint="@color/neon_cyan"
+                android:thumbTint="@color/neon_magenta" />
+        </LinearLayout>
+
+        <!-- CARD 4: MONET COLOR SYNC & PARALLAX COMPOSITING -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_card_cyan"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.06"
+                android:text="COLOR SYNC &amp; COMPOSITING"
+                android:textColor="@color/neon_cyan"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <Switch
+                android:id="@+id/sw_ptc_monet_sync"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Monet Color Sync (pull active PixelBlendr palette)"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/layout_ptc_custom_colors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/et_ptc_primary_hex"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input_box"
+                    android:hint="#00F0FF"
+                    android:inputType="textNoSuggestions"
+                    android:maxLength="9"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:singleLine="true"
+                    android:text="#00F0FF"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_muted"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+
+                <EditText
+                    android:id="@+id/et_ptc_secondary_hex"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input_box"
+                    android:hint="#FF00AA"
+                    android:inputType="textNoSuggestions"
+                    android:maxLength="9"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:singleLine="true"
+                    android:text="#FF00AA"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_muted"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+
+                <Button
+                    android:id="@+id/btn_ptc_apply_colors"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_btn_magenta"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:text="Set"
+                    android:textAllCaps="false"
+                    android:textColor="@color/neon_magenta"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <Switch
+                android:id="@+id/sw_ptc_layer_parallax"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Layer Particles Over Parallax Wallpaper (Module 2 + 3)"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

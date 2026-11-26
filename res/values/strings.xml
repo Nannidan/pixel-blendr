@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelBlendr</string>
+    <string name="service_label">PixelBlendr Auto-Reapply Daemon</string>
+    <string name="tile_label">PixelBlendr</string>
+    <string name="notif_channel_name">PixelBlendr Auto-Reapply</string>
+    <string name="notif_channel_desc">Keeps custom Monet palettes applied across wallpaper and Shizuku updates.</string>
+    <string name="parallax_wallpaper_label">PixelBlendr 3D Parallax</string>
+    <string name="parallax_wallpaper_desc">Wonderland-style multi-layer 3D depth parallax live wallpaper for Pixel 8 Pro.</string>
+    <string name="particle_wallpaper_label">PixelBlendr Physics Particles</string>
+    <string name="particle_wallpaper_desc">Gravity and multi-touch physics particle live wallpaper with 16 AMOLED presets.</string>
+</resources>
